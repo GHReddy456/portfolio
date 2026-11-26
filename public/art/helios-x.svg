@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <circle cx="220" cy="240" r="76" stroke="#F59E0B" stroke-width="2"/>
+  <path d="M316 240H406" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="425" y="160" width="175" height="160" rx="12" fill="#181818" stroke="#3B82F6" stroke-width="2"/>
+  <text x="220" y="246" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="18">SOLAR</text>
+  <text x="512" y="226" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="22">H2</text>
+  <text x="512" y="258" text-anchor="middle" fill="#7DD3C7" font-family="monospace" font-size="12">300-500 °C ATT</text>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">14 · CLEANTECH WEB / HELIOS-X</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">PLASTIC TO HYDROGEN · CARBON CAPTURE · VERCEL</text>
+</svg>

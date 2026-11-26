@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="155" y="125" width="130" height="230" rx="18" fill="#181818" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M315 240H415" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="440" y="145" width="145" height="190" rx="12" fill="#181818" stroke="#F59E0B" stroke-width="2"/>
+  <text x="512" y="226" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="15">RUST_VTOP</text>
+  <text x="512" y="256" text-anchor="middle" fill="#3B82F6" font-family="monospace" font-size="13">LIBSQL CLIENT</text>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">12 · CROSS PLATFORM / CAPACITOR</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">NEXT.JS · ANDROID &amp; IOS · RADIX UI · RUST</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <circle cx="362" cy="240" r="130" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.5"/>
+  <circle cx="362" cy="240" r="85" stroke="#8B5CF6" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="362" cy="240" r="40" stroke="#F59E0B" stroke-width="2"/>
+  <path d="M232 240H492M362 110V370" stroke="#272727" stroke-width="1.5"/>
+  <circle cx="315" cy="195" r="8" fill="#F59E0B"/>
+  <circle cx="420" cy="275" r="8" fill="#3B82F6"/>
+  <circle cx="395" cy="180" r="6" fill="#FFFFFF"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">05 · AI SIMULATION / OPENENV</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">META PYTORCH OPENENV × SCALER FINALIST</text>
+</svg>

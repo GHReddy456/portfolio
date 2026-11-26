@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="115" y="120" width="240" height="235" rx="12" fill="#181818" stroke="#F59E0B" stroke-width="2"/>
+  <path d="M145 165H285M145 195H315M145 225H260M145 255H305M145 285H235" stroke="#D4D4D8" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M375 235H435" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="455" y="150" width="160" height="175" rx="12" fill="#181818" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="535" y="215" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="15">ARDUINO CLI</text>
+  <text x="535" y="246" text-anchor="middle" fill="#A3A3A3" font-family="monospace" font-size="12">COMPILE + FLASH</text>
+  <text x="535" y="274" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="12">AUTO DIAGNOSE</text>
+  <text x="48" y="68" fill="#F59E0B" font-family="monospace" font-size="14">08 · AGENTIC DEVELOPER TOOLS</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">AI AGENT · EMBEDDED WORKFLOWS · SERIAL MONITOR</text>
+</svg>

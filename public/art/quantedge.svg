@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="95" y="118" width="535" height="240" rx="12" fill="#181818" stroke="#272727" stroke-width="2"/>
+  <path d="M165 190V290M235 160V270M305 200V310M375 155V255M445 170V275M515 145V245" stroke="#A3A3A3" stroke-width="2"/>
+  <rect x="155" y="210" width="20" height="55" fill="#22C55E"/>
+  <rect x="225" y="185" width="20" height="60" fill="#3B82F6"/>
+  <rect x="295" y="220" width="20" height="65" fill="#EF4444"/>
+  <rect x="365" y="175" width="20" height="55" fill="#22C55E"/>
+  <rect x="435" y="195" width="20" height="55" fill="#3B82F6"/>
+  <rect x="505" y="165" width="20" height="55" fill="#22C55E"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">08 · FINTECH TERMINAL / MONOREPO</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">NSE/BSE · NASDAQ · 13 ALGORITHMS · PAPER TRADING</text>
+</svg>

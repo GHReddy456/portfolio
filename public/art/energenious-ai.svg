@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <path d="M105 320C180 285 220 185 310 215C400 245 455 130 620 155" stroke="#22C55E" stroke-width="4" stroke-linecap="round"/>
+  <path d="M105 340C195 315 265 250 365 260C465 270 520 205 620 220" stroke="#3B82F6" stroke-width="3" stroke-dasharray="6 4" stroke-linecap="round"/>
+  <circle cx="310" cy="215" r="8" fill="#22C55E"/>
+  <circle cx="485" cy="155" r="8" fill="#FFFFFF"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">09 · CLEANTECH AI / GRID OPTIMIZATION</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">FASTAPI · MONGODB · LSTM · PROPHET · OR-TOOLS</text>
+</svg>

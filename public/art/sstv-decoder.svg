@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <path d="M110 240H170L195 170L225 310L255 150L285 320L315 210L345 270L385 180L425 295L465 200L495 260L530 240H615" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">16 · SIGNAL PROCESSING / STUB</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">SSTV_DECODER · EARLY REPOSITORY INITIALIZED</text>
+</svg>

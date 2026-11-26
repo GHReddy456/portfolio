@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="120" y="120" width="210" height="210" rx="12" fill="#181818" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M120 190H330M120 260H330M190 120V330M260 120V330" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <rect x="190" y="190" width="70" height="70" fill="#3B82F6" fill-opacity="0.35"/>
+  <rect x="260" y="120" width="70" height="70" fill="#8B5CF6" fill-opacity="0.35"/>
+  <path d="M365 225H445" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="465" y="145" width="140" height="160" rx="12" fill="#181818" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="535" y="218" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="28" font-weight="600">64.03</text>
+  <text x="535" y="248" text-anchor="middle" fill="#3B82F6" font-family="monospace" font-size="13">mIoU (+2.83 pp)</text>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">03 · COMPUTER VISION / LOVEDA</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">PYTORCH · SEMANTIC SEGMENTATION · ~7.7M PARAMS</text>
+</svg>

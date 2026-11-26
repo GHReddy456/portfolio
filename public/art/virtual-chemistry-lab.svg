@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <path d="M320 130H405M338 130V210L265 345C258 358 267 375 282 375H443C458 375 467 358 460 345L387 210V130" stroke="#D4D4D8" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M292 295H433L454 338C458 346 452 356 443 356H282C273 356 267 346 271 338L292 295Z" fill="#3B82F6" fill-opacity="0.35" stroke="#3B82F6" stroke-width="1.5"/>
+  <circle cx="345" cy="325" r="5" fill="#FFFFFF"/>
+  <circle cx="385" cy="312" r="4" fill="#8B5CF6"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">09 · EDUCATIONAL TECHNOLOGY</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">INTERACTIVE SIMULATION · FIRST PLACE SIMVERSE 2025</text>
+</svg>

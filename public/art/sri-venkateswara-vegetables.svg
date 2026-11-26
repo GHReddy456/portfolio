@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="115" y="115" width="495" height="245" rx="12" fill="#181818" stroke="#22C55E" stroke-width="2"/>
+  <path d="M145 170H580M145 215H580M145 260H580M145 305H580" stroke="#272727" stroke-width="2"/>
+  <rect x="145" y="132" width="160" height="22" rx="4" fill="#22C55E" fill-opacity="0.3"/>
+  <rect x="490" y="132" width="90" height="22" rx="4" fill="#3B82F6" fill-opacity="0.3"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">11 · COMMERCE OPS / SUPABASE LEDGER</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">REACT · SUPABASE AUTH · ZOD · 30 DAY PRINT ARCHIVE</text>
+</svg>

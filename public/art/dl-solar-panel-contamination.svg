@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="135" y="120" width="240" height="230" rx="10" fill="#181818" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M135 196H375M135 272H375M215 120V350M295 120V350" stroke="#3B82F6" stroke-opacity="0.4" stroke-width="1.5"/>
+  <rect x="215" y="196" width="80" height="76" fill="#F59E0B" fill-opacity="0.4"/>
+  <rect x="295" y="120" width="80" height="76" fill="#EF4444" fill-opacity="0.35"/>
+  <rect x="415" y="140" width="180" height="190" rx="12" fill="#181818" stroke="#272727" stroke-width="2"/>
+  <text x="505" y="195" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="16">GRAD-CAM</text>
+  <text x="505" y="232" text-anchor="middle" fill="#3B82F6" font-family="monospace" font-size="13">RESNET50 · VGG16</text>
+  <text x="505" y="262" text-anchor="middle" fill="#A3A3A3" font-family="monospace" font-size="12">6 SURFACE STATES</text>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">07 · COMPUTER VISION / PV INSPECTION</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">PYTORCH · ALEXNET · GRAD-CAM LOCALIZATION</text>
+</svg>

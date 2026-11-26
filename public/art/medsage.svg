@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#090B10"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <rect x="135" y="115" width="220" height="240" rx="14" fill="#181818" stroke="#272727" stroke-width="2"/>
+  <circle cx="245" cy="235" r="76" stroke="#3B82F6" stroke-width="2" stroke-dasharray="6 4"/>
+  <ellipse cx="245" cy="235" rx="44" ry="56" fill="#3B82F6" fill-opacity="0.2" stroke="#FFFFFF" stroke-width="1.5"/>
+  <rect x="395" y="135" width="195" height="200" rx="14" fill="#181818" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M425 180H560M425 212H540M425 244H555M425 276H505" stroke="#D4D4D8" stroke-width="4" stroke-linecap="round"/>
+  <text x="48" y="68" fill="#3B82F6" font-family="monospace" font-size="14">04 · HEALTHCARE AI / CLINICAL</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">MEDSAM · GEMINI · THIRD PLACE RADIOTHON 2026</text>
+</svg>

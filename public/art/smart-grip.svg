@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#0B0B0B"/>
+  <rect x="24" y="24" width="677" height="452" rx="16" stroke="#272727" stroke-width="2"/>
+  <path d="M180 390V235M255 390V170M330 390V135M405 390V165M480 390V220" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" stroke-opacity="0.7"/>
+  <rect x="220" y="260" width="210" height="110" rx="16" fill="#181818" stroke="#D4D4D8" stroke-width="2"/>
+  <circle cx="180" cy="235" r="9" fill="#F59E0B"/>
+  <circle cx="255" cy="170" r="9" fill="#F59E0B"/>
+  <circle cx="330" cy="135" r="9" fill="#F59E0B"/>
+  <circle cx="405" cy="165" r="9" fill="#F59E0B"/>
+  <circle cx="480" cy="220" r="9" fill="#F59E0B"/>
+  <circle cx="325" cy="315" r="24" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="48" y="68" fill="#F59E0B" font-family="monospace" font-size="14">01 · HARDWARE / ASSISTIVE IOT</text>
+  <text x="48" y="444" fill="#A3A3A3" font-family="monospace" font-size="13">ESP32 · 5 FLEX SENSORS · ADS1115 · MPU6050 · RUST</text>
+</svg>
